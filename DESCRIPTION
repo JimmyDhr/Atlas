@@ -1,0 +1,29 @@
+Package: atlas
+Title: ATLAS: Metric-Regularized 24-Hour Movement Phenotypes
+Version: 0.0.1.9000
+Authors@R: c(
+    person("ATLAS", "Contributors", email = "atlas@example.org", role = c("aut", "cre"))
+  )
+Description: Experimental ATLAS shell for building a metric-regularized
+    24-hour movement phenotype layer. The package consumes standardized
+    accelerometer metric panels, optionally produced by Universal Accel, and
+    maps source metrics into common ATLAS scores, bands, day-level phenotypes,
+    episode summaries, and validity reports.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends:
+    R (>= 4.1.0)
+Imports:
+    data.table,
+    stats,
+    utils,
+    graphics
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    ggplot2,
+    shiny
+Config/testthat/edition: 3

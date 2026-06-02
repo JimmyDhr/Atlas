@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck
+outputs/*
+!outputs/.gitkeep
+.DS_Store
+*.html
+*.pdf
