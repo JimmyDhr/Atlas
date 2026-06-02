@@ -1,0 +1,32 @@
+---
+title: "ATLAS Architecture"
+output: html_document
+---
+
+# ATLAS architecture
+
+ATLAS is a phenotype layer, not a raw-processing replacement.
+
+```text
+raw data
+  -> Universal Accel
+  -> standardized metric panel
+  -> ATLAS regularization
+  -> ATLAS-native indices
+```
+
+# Core alpha claim
+
+For the same epoch and same location, different supported metrics should map into the same ATLAS score space.
+
+# ATLAS-native outputs
+
+- ATLAS score
+- ATLAS z
+- ATLAS band
+- ATLAS volume
+- ATLAS distribution gradient
+- ATLAS MX
+- ATLAS upper-tail movement
+- ATLAS transition rate
+- validity flags
