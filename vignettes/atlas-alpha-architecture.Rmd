@@ -1,0 +1,29 @@
+---
+title: "ATLAS Alpha Architecture"
+output: html_document
+---
+
+# ATLAS alpha architecture
+
+ATLAS is a phenotype layer, not a raw-processing replacement.
+
+```text
+raw data
+  -> Universal Accel backend
+  -> standardized ATLAS metric panel
+  -> metric regularization
+  -> ATLAS score/bands
+  -> distribution + fragmentation + sleep/rest + motif modules
+  -> 24-hour ATLAS outputs
+```
+
+# Module maturity
+
+| Module | Status |
+|---|---|
+| Metric regularization | Alpha runnable |
+| Distribution indices | Alpha runnable |
+| Fragmentation | Alpha heuristic |
+| Sleep/rest | Alpha heuristic, not validated sleep |
+| Motifs | Alpha structural motifs, not activity labels |
+| Universal Accel backend | Adapter/rerouting, not copied code |
